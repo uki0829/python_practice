@@ -1,0 +1,3 @@
+In Python you can print something
+In Python you can define a function
+In Python you can create a class object
